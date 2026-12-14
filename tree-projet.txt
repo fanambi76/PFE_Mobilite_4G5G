@@ -1,0 +1,22 @@
+PFE_Mobilite_4G5G/
+│
+├── 01_doppler/
+│   └── calcul_doppler.py
+│
+├── 02_mobilite/
+│   └── modeles_mobilite.py
+│
+├── 03_handover/
+│   └── simulation_handover.py
+│
+├── 04_qos/
+│   └── evaluation_qos.py
+│
+├── 05_resultats/
+│   └── comparaison.py
+│
+├── utils/
+│   └── parametres.py
+│
+├── main.py
+└── README.md
